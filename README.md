@@ -63,7 +63,7 @@
 - 🛡️ AI Threat Modelling Certification.
 - 🤖 Cisco Introduction to Machine Learning.
 - 🌍 Showcased SmartFarm Kenya at GITEX Africa Kenya.
-- 💡 Participated in the Riara Design Thinking Hackathon.
+- 💡 Participated in the Riara Design Thinking Hackathon(3rd place)
 
 ---
 
