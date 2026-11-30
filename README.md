@@ -2,7 +2,7 @@
 
 ### 🤖 AI Engineer | 🚀 Founder | 🎓 Data Science Student
 
-🤖 AI Engineer at **Liquid Intelligent Technologies**, building and exploring intelligent systems.<br/>
+🤖 currently at **Liquid Intelligent Technologies**, building and exploring intelligent systems.<br/>
 🎓 Pursuing a BSc in **Data Science** at IU International University of Applied Sciences.<br/>
 🚀 Founder of [**JengaSmart**](#) — building technology to make construction smarter, more transparent and accessible across Africa.<br/>
 🌱 Currently working on **MedMind AI**, exploring AI-powered medical information and clinical decision-support systems.<br/>
